@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+# Local source video and images
+data/
+videos/
+evaluation/board_frames/
+evaluation/piece_frames/
+evaluation/comparison*.jpg
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.jpg
+*.jpeg
+*.png
+# Local reports/results
+*.docx
+*.pdf
+*.log
+.env
+.env.*

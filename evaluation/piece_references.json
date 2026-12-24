@@ -1,0 +1,79 @@
+[
+  {
+    "case": "mbpOT0DIkIo-240",
+    "group": "development",
+    "file": "mbpOT0DIkIo-240-manual-warp.jpg",
+    "white": "c8 d7 c6 b3 f3",
+    "black": "e8 g8 e6 f5 d1 h1"
+  },
+  {
+    "case": "r2k3JFC8tlU-180",
+    "group": "development",
+    "file": "r2k3JFC8tlU-180-manual-warp.jpg",
+    "white": "a8 b7 a6 c6 b5 a4 a2 c2 f1",
+    "black": "c8 g8 f7 h7 h5 e4 g4 f3 h3"
+  },
+  {
+    "case": "oppjEiS2yus-60",
+    "group": "development",
+    "file": "oppjEiS2yus-60-manual-warp.jpg",
+    "white": "a8 c8 b7 d7 a6 a4 c4 b3 a2 c2 b1",
+    "black": "g8 f7 h7 g6 f5 h5 e4 g4 h3 f1 h1"
+  },
+  {
+    "case": "1NBEMz1tdIY-60",
+    "group": "development",
+    "file": "1NBEMz1tdIY-60-manual-warp.jpg",
+    "white": "g8 f7 h7 g6 f5 h5 e4 f3 h3 g2 f1 h1",
+    "black": "a8 c8 b7 d7 a6 b5 a4 b3 d3 a2 c2 b1"
+  },
+  {
+    "case": "p3SEA6OyqbU-60",
+    "group": "development",
+    "file": "p3SEA6OyqbU-60-manual-warp.jpg",
+    "white": "a8 e8 b7 a6 c6 b5 d5 a4 c4 b3 a2 b1",
+    "black": "g8 f7 h7 g6 f5 h5 e4 f3 h3 e2 g2 h1"
+  },
+  {
+    "case": "R7ib0G5-jy4-180",
+    "group": "development",
+    "file": "R7ib0G5-jy4-180-manual-warp.jpg",
+    "white": "h7 e6 f5 h5 g4 f3 h3 g2 h1",
+    "black": "c8 b7 a6 a4 c4 b3 a2 d1 f1"
+  },
+  {
+    "case": "az-TQmKJzjQ-240",
+    "group": "development",
+    "file": "az-TQmKJzjQ-240-manual-warp.jpg",
+    "white": "f7 g6 h5 f3 f1",
+    "black": "b7 a6 c4 d3 c2"
+  },
+  {
+    "case": "1NBEMz1tdIY-300",
+    "group": "holdout",
+    "file": "1NBEMz1tdIY-300-auto-warp.jpg",
+    "white": "e8 h7 e6 f5 g4 f3 g2 f1",
+    "black": "c8 a6 c6 b5 c4 d3 a2 d1"
+  },
+  {
+    "case": "az-TQmKJzjQ-300",
+    "group": "holdout",
+    "file": "az-TQmKJzjQ-300-auto-warp.jpg",
+    "white": "e6 g6 h5 f3 f1",
+    "black": "b7 a6 c4 d3 d1"
+  },
+  {
+    "case": "R7ib0G5-jy4-300",
+    "group": "holdout",
+    "file": "R7ib0G5-jy4-300-auto-warp.jpg",
+    "white": "g8 e6 f5 h5 e4 g4 h3 g2 h1",
+    "black": "c8 a6 c6 a4 c4 a2 c2 d1 f1"
+  },
+  {
+    "case": "oppjEiS2yus-300",
+    "group": "holdout",
+    "file": "oppjEiS2yus-300-auto-warp.jpg",
+    "white": "a8 c8 b7 a6 c6 a4 c4 b3 a2 c2 b1",
+    "black": "g8 f7 h7 g6 f5 h5 e4 g4 h3 f1 h1"
+  }
+]
